@@ -1,4 +1,4 @@
-# 🎓 Bunkwise — Attendance Intelligence Chrome Extension
+# 🎓 Grow Attendance — Attendance Intelligence Chrome Extension
 
 > **Know what to attend. Skip smarter. Maintain your attendance buffer without stress.**
 
